@@ -1,0 +1,56 @@
+<!DOCTYPE html> 
+<html>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My diary </title>
+  </head>
+  <body>
+    <header>
+      <h1> My personal diary </h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html"><h4>Main page</h4></a></li>
+            <li><a href="about.html"><h4>About myself</h4></a></li>
+            <li><a href="contacts.html"><h4>Contacts</h4></a></li>
+             <li><a href="entries.html"><h4>My records</h4></a></li>
+        </ul>
+    </nav>
+    <main>
+      <article class="diary-entry">
+        <h2> My first record </h2>
+        <p> Today I finally started learning programming </p>
+      </article>
+    </main>
+     <main>
+           
+            <section class="add-entry-form">
+                <h2>Add a new record</h2>
+                <form id="entryForm">
+                    <div class="form-group">
+                        <label for="title">Headline:</label>
+                        <input type="text" id="title" name="title" required 
+                               placeholder="Введите заголовок...">
+                    </div>
+                    <div class="form-group">
+                        <label for="content">Text of the record:</label>
+                        <textarea id="content" name="content" rows="5" required
+                                  placeholder="Напишите ваши мысли..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">New record</button>
+                </form>
+            </section>
+            <section class="recent-entries">
+                <h2>Latest records</h2>
+                <div id="entriesList">
+                   
+                </div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+        
+  </body>
+</html>

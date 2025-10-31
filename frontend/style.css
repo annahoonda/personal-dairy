@@ -1,0 +1,101 @@
+* {
+    margin: 10;
+    padding: 10;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+  }
+  header {
+    background-color: rgb(244, 134, 187);
+    color: rgba(22, 21, 16, 0.758);
+    border-radius: 5px;
+    padding: 15px;
+  }
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+  }
+  nav a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: rgba(22, 21, 16, 0.758);
+    color: rgb(244, 134, 187);
+    border-radius: 8px;
+    padding: 3px 15px;
+    transition: 0.2s;
+  }
+  nav a:hover {
+    background-color: #d35d90;
+    color: #fff;
+    transform: translateY(-2px); 
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  }
+  main img {
+    width: 100%;
+    border-radius: 35px;
+  }
+  main a {
+    text-decoration: none;
+
+  }
+  .contacts {
+    background-color: rgb(244, 134, 187);
+    color: rgba(22, 21, 16, 0.758);
+    padding: 10px 15px;
+    border-radius: 40px 15px;
+    list-style: none;
+  }
+  .add-entry-form {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #333;
+}
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.btn-delete {
+    background: #ff4444;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-delete:hover {
+    background: #cc0000;
+}
+
+.entry-date {
+    color: #666;
+    font-size: 0.9em;
+    font-style: italic;
+    margin: 5px 0;
+}
+  
